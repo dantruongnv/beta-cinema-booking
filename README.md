@@ -7,8 +7,8 @@
 | Họ tên | MSSV | Vai trò |
 |---|---|---|
 | <Nguyễn Văn Trường> | <2024611134> | <Phụ trách web> |
-| <Lê Thanh Long> | <MSSV> | <Vai trò> |
-| <Nguyễn Văn An> | <MSSV> | <Vai trò> |
+| <Lê Thanh Long> | <2024609757> | <Trưởng nhóm> |
+| <Nguyễn Văn An> | <2024605418> | <Frontend & DB Developer> |
 
 ## Công nghệ sử dụng
 
