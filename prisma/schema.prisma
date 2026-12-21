@@ -190,5 +190,5 @@ model Payment {
   paidAt          DateTime?
   createdAt       DateTime      @default(now())
   bookingId       Int           @unique
-  booking         Booking       @relation(fields: [bookingId], references: [id])
+  booking         Booking       @relation(fields: [bookingId], references: [id], onDelete: Cascade)
 }
